@@ -1,0 +1,94 @@
+{
+  "model_name": "RandomForestClassifier",
+  "model_version": "1.0.0",
+  "dataset_name": "PhishGuard Curated Benchmark URL Corpus (Simulated/Curated)",
+  "dataset_size": 400,
+  "train_size": 320,
+  "test_size": 80,
+  "features_count": 15,
+  "accuracy": 1.0,
+  "precision": 1.0,
+  "recall": 1.0,
+  "f1_score": 1.0,
+  "roc_auc": 1.0,
+  "confusion_matrix": [
+    [
+      40,
+      0
+    ],
+    [
+      0,
+      40
+    ]
+  ],
+  "feature_importance": {
+    "url_length": 0.0658,
+    "domain_length": 0.1875,
+    "dot_count": 0.0255,
+    "hyphen_count": 0.1216,
+    "special_char_count": 0.0444,
+    "digit_count": 0.0312,
+    "has_ip_address": 0.0074,
+    "has_https": 0.3146,
+    "suspicious_keywords": 0.157,
+    "has_at_symbol": 0.0048,
+    "subdomain_count": 0.0097,
+    "is_shortened": 0.0027,
+    "suspicious_path_depth": 0.0132,
+    "unusual_encoding": 0.0,
+    "digit_ratio": 0.0146
+  },
+  "comparison": {
+    "LogisticRegression": {
+      "accuracy": 1.0,
+      "precision": 1.0,
+      "recall": 1.0,
+      "f1_score": 1.0,
+      "roc_auc": 1.0,
+      "confusion_matrix": [
+        [
+          40,
+          0
+        ],
+        [
+          0,
+          40
+        ]
+      ]
+    },
+    "DecisionTreeClassifier": {
+      "accuracy": 1.0,
+      "precision": 1.0,
+      "recall": 1.0,
+      "f1_score": 1.0,
+      "roc_auc": 1.0,
+      "confusion_matrix": [
+        [
+          40,
+          0
+        ],
+        [
+          0,
+          40
+        ]
+      ]
+    },
+    "RandomForestClassifier": {
+      "accuracy": 1.0,
+      "precision": 1.0,
+      "recall": 1.0,
+      "f1_score": 1.0,
+      "roc_auc": 1.0,
+      "confusion_matrix": [
+        [
+          40,
+          0
+        ],
+        [
+          0,
+          40
+        ]
+      ]
+    }
+  }
+}
